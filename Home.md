@@ -2,7 +2,7 @@
 
 A desk clock built on an ESP32 and a 2.8" ST7789 TFT. India (IST) is the big hero time, the UK (GMT/BST) sits underneath, and a bell turns red when any of your systems pushes a notification to a small PHP endpoint.
 
-![Clock](https://raw.githubusercontent.com/YOUR_USER/esp32-ist-uk-clock/main/IMAGE_B.jpeg)
+![Clock](https://raw.githubusercontent.com/saini78446/ESP_Dev_Board_28/main/IMAGE_B.jpeg)
 
 ## Start here
 
